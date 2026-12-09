@@ -3,6 +3,7 @@
 Cada ADR registra **uma** decisão: contexto, decisão e consequências. Log só de acréscimos: decisão nova = nova seção no fim; em decisão antiga, só a linha de status muda.
 
 | ADR | Decisão | Status |
+teste teste ste ste 
 | :--- | :--- | :--- |
 | [ADR-001](#adr-001--git-como-fonte-da-verdade-das-notas) | Notas vivem em git (substitui o Google Drive) | Aceito — em implementação (API em 2026-12-09; web pendente); complementado pelo 006 |
 | [ADR-002](#adr-002--postgresql-como-índice-derivado) | PostgreSQL é índice derivado, reconstruível | Aceito — parcial (índice derivado do git em 2026-12-09) |
