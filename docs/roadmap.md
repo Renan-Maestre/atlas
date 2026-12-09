@@ -6,6 +6,7 @@ Ordem pensada para chegar logo a uma ferramenta que **times** usem de verdade. O
 - [x] Repositório git, `.gitignore`, script `typecheck`
 - [x] Documentação: visão, arquitetura, modelo de dados, multiusuário, ADRs 001–010, referência do Obsidian
 - [x] `CLAUDE.md`, agentes e skills do projeto (`.claude/`)
+- [ ] askldfjhgaçksjldhfçlkashdçflkas
 
 ## Etapa 1 — Fundação técnica ✅ (2026-12-08)
 - [x] Lint + formatador e script `lint`
