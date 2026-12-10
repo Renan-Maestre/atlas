@@ -1,0 +1,10 @@
+{
+	"nodes":[
+		{"id":"ccc98af41bbe9e19","type":"group","label":"teste de grupo","x":274,"y":316,"width":1094,"height":520},
+		{"id":"3c58943c1ff907ad","type":"text","text":"isso é um teste \n","x":333,"y":375,"width":255,"height":80},
+		{"id":"ee0e10eee53900a0","type":"file","file":"docs/referencia-obsidian.md","x":672,"y":413,"width":260,"height":120}
+	],
+	"edges":[
+		{"id":"050b2316c9e2b956","fromNode":"3c58943c1ff907ad","fromSide":"right","toNode":"ee0e10eee53900a0","toSide":"left"}
+	]
+}
