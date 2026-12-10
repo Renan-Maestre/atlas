@@ -1,7 +1,7 @@
 # Arquitetura
 
 ## Visão geral (alvo)
-
+[[docs/referencia-obsidian]]
 ```
    Pessoas (navegador)                         Agentes de IA
           │ cookie de sessão                        │ token de API (escopo: 1 time)
@@ -139,7 +139,7 @@ Tags **não** são persistidas: são recalculadas do conteúdo em cada `GET /api
 ### Schema alvo ⬜
 
 Princípio: **tudo que vem das notas é derivado e reconstruível** a partir do repositório git ([ADR-002](./decisoes.md#adr-002--postgresql-como-índice-derivado)). Identidade, sessões, times, vaults e solicitações de mudança são os dados primários do banco.
-
+fasjdhfvliasdhfça
 ```
 Dados primários                                Índice derivado (só a branch principal)
 ───────────────                                ───────────────────────────────────────
